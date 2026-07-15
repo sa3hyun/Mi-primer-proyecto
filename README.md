@@ -31,7 +31,3 @@ Para abrir y correr este proyecto en tu computadora, sigue estos pasos:
 * Cómo usar el depurador (debugger) para encontrar errores.
 * [Agrega aquí cualquier otro logro, por ejemplo: "A usar bucles `for` y condicionales `if`"].
 
----
-
-## 👤 Autor
-* **Tu Nombre** - [Tu perfil de GitHub si tienes, o tu correo]
